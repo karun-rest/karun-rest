@@ -46,8 +46,10 @@ CI/CD Integration     █████████████████░░�
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=karun-rest&show_icons=true&theme=tokyonight&hide_border=true" alt="Karun's GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=karun-rest&layout=compact&theme=tokyonight&hide_border=true" alt="Karun's most used languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=karun-rest&theme=tokyonight" alt="Karun's GitHub activity" />
+
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=karun-rest&theme=tokyonight" alt="Karun's GitHub statistics" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=karun-rest&theme=tokyonight&utcOffset=11" alt="Karun's commit activity by time" />
 
 </div>
 
